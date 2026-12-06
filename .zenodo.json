@@ -1,0 +1,30 @@
+{
+  "title": "Artesian Well Site Assessment Data",
+  "description": "<p>A dataset capturing geospatial, structural, usage, and management characteristics of artesian well sites.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/artesianwells/\">https://openwashdata.github.io/artesianwells/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Mhango, Emmanuel",
+      "orcid": "0000-0003-3197-6244"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["artesian wells", "water resources", "Malawi", "water management", "geospatial data"],
+  "version": "0.1.1",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/artesianwells",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/artesianwells/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

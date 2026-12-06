@@ -1,7 +1,7 @@
 directory,file_name,variable_name,variable_type,description
 data/,artesianwells.rda,date_submitted,character,Date when the survey or data entry was submitted
-data/,artesianwells.rda,latitude,numeric,Latitude coordinate of the surveyed site
-data/,artesianwells.rda,longitude,numeric,Longitude coordinate of the surveyed site
+data/,artesianwells.rda,latitude,numeric,"Latitude coordinate of the surveyed site, rounded to two decimal places (about 1 km)"
+data/,artesianwells.rda,longitude,numeric,"Longitude coordinate of the surveyed site, rounded to two decimal places (about 1 km)"
 data/,artesianwells.rda,artesian_well,character,Indicates whether the location of the artesian well
 data/,artesianwells.rda,district,character,Administrative district where the site is located
 data/,artesianwells.rda,traditional_authority,character,Traditional authority under which the site falls
@@ -17,9 +17,9 @@ data/,artesianwells.rda,seasonal_unavail,character,Indicates if the site becomes
 data/,artesianwells.rda,area_photos,character,Links or filenames of photos showing the broader site area
 data/,artesianwells.rda,abstraction_nearby,character,Indicates if there are other water abstractions near the site
 data/,artesianwells.rda,abstraction_count,numeric,Number of nearby water abstractions
-data/,artesianwells.rda,abs1_name,character,Name or label of the nearest water abstraction
-data/,artesianwells.rda,abs1_latitude,numeric,Latitude of the nearest abstraction
-data/,artesianwells.rda,abs1_longitude,numeric,Longitude of the nearest abstraction
+data/,artesianwells.rda,abs1_name,character,Name or label of the nearest water abstraction; names of private persons are replaced by a neutral label
+data/,artesianwells.rda,abs1_latitude,numeric,"Latitude of the nearest abstraction, rounded to two decimal places (about 1 km)"
+data/,artesianwells.rda,abs1_longitude,numeric,"Longitude of the nearest abstraction, rounded to two decimal places (about 1 km)"
 data/,artesianwells.rda,abs1_method,character,Method used at the nearest abstraction
 data/,artesianwells.rda,abs1_region,character,Region or area where the nearest abstraction is located
 data/,artesianwells.rda,recharge_known,character,Indicates if groundwater recharge source is known

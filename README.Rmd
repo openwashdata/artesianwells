@@ -29,7 +29,7 @@ knitr::opts_chunk$set(
 [![License: CC BY
 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![R-CMD-check](https://github.com/openwashdata/artesianwells/workflows/R-CMD-check/badge.svg)](https://github.com/openwashdata/artesianwells/actions)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15824828.svg)](https://doi.org/10.5281/zenodo.15824828)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15824828.svg)](https://zenodo.org/doi/10.5281/zenodo.15824828)
 
 <!-- badges: end -->
 
@@ -45,7 +45,8 @@ management structures.
 
 Key variables
 
--   Geolocation: Coordinates to map and analyze spatial distribution.
+-   Geolocation: Coordinates (rounded to about 1 km) to map and analyze
+    spatial distribution.
 -   Water source information: Whether the well is artesian, presence of
     structures, ability to test flow, and the time (in seconds) to fill
     a 20-liter container.
@@ -109,7 +110,7 @@ infrastructure needs.
 3.  Community Health and Livelihood Planning The dataset helps evaluate
     the adequacy of water sources for domestic and agricultural use,
     which is critical for public health and economic planning.
-4.  Geospatial and GIS Mapping Projects The detailed coordinates and
+4.  Geospatial and GIS Mapping Projects The coordinates and
     associated metadata support mapping efforts to visualize and analyze
     spatial patterns in water accessibility and site clustering.
 5.  Monitoring and Evaluation (M&E) Organizations implementing rural
@@ -165,6 +166,10 @@ read_csv("data-raw/dictionary.csv") |>
 
 The package provides access to detailed information on artesian well
 sites
+
+**Data protection.** All coordinates are rounded to two decimal places (about 1 km). Names of private persons in `abs1_name` are
+replaced by neutral labels. The raw file in `data-raw/` is the reduced
+file.
 
 ```{r}
 library(artesianwells)

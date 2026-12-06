@@ -1,3 +1,12 @@
+# artesianwells 0.1.1
+
+* Data protection: names of private persons in `abs1_name` are replaced by
+  neutral labels (4 rows).
+* Data protection: all coordinates are rounded to two decimal places (about 1 km).
+* The raw file in `data-raw/` is the reduced file. Earlier versions of the data
+  were removed from the repository history.
+* No rows or columns were added or removed.
+
 # artesianwells 0.1.0
 
 * Initial release to GitHub

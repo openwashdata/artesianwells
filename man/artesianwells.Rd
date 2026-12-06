@@ -8,8 +8,8 @@
 A tibble with 44 rows and 29 variables
 \describe{
 \item{date_submitted}{Date when the survey or data entry was submitted}
-\item{latitude}{Latitude coordinate of the surveyed site}
-\item{longitude}{Longitude coordinate of the surveyed site}
+\item{latitude}{Latitude coordinate of the surveyed site, rounded to two decimal places (about 1 km)}
+\item{longitude}{Longitude coordinate of the surveyed site, rounded to two decimal places (about 1 km)}
 \item{artesian_well}{Indicates whether the location of the artesian well}
 \item{district}{Administrative district where the site is located}
 \item{traditional_authority}{Traditional authority under which the site falls}
@@ -25,9 +25,9 @@ A tibble with 44 rows and 29 variables
 \item{area_photos}{Links or filenames of photos showing the broader site area}
 \item{abstraction_nearby}{Indicates if there are other water abstractions near the site}
 \item{abstraction_count}{Number of nearby water abstractions}
-\item{abs1_name}{Name or label of the nearest water abstraction}
-\item{abs1_latitude}{Latitude of the nearest abstraction}
-\item{abs1_longitude}{Longitude of the nearest abstraction}
+\item{abs1_name}{Name or label of the nearest water abstraction; names of private persons are replaced by a neutral label}
+\item{abs1_latitude}{Latitude of the nearest abstraction, rounded to two decimal places (about 1 km)}
+\item{abs1_longitude}{Longitude of the nearest abstraction, rounded to two decimal places (about 1 km)}
 \item{abs1_method}{Method used at the nearest abstraction}
 \item{abs1_region}{Region or area where the nearest abstraction is located}
 \item{recharge_known}{Indicates if groundwater recharge source is known}

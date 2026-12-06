@@ -27,6 +27,16 @@ data_in <- data_in %>%
   filter(!is.na(latitude))
 
 
+# Data protection --------------------------------------------------------------
+# The raw file in this repository is a reduced file, not the file as collected:
+# before it was added, names of private persons in abs1_name were replaced by
+# neutral labels and all coordinates (the wells' own and those of the nearest abstraction)
+# were rounded to two decimal places (about 1 km).
+# The step below repeats the rounding, so the published precision is set in code.
+data_in <- data_in %>%
+  mutate(across(c(latitude, longitude, abs1_latitude, abs1_longitude), ~ round(.x, 2)))
+
+
 # Function to check for non-UTF-8 characters in character columns
 check_utf8 <- function(df) {
   # Identify columns with invalid UTF-8 characters

@@ -1,11 +1,14 @@
-bibentry(
-  bibtype = "Misc",
-  title = "artesianwells: Artesian Well Site Assessment Data",
-  author = person("Emmanuel", "Mhango", email = "emmanuellmhango@gmail.com", role = c("aut", "cre")),
-  year = 2025,
-  url = "https://github.com/openwashdata/artesianwells",
-  abstract = "A dataset capturing geospatial, structural, usage, and management characteristics of artesian well sites.",
-  version = "0.1.0",
-  type = "dataset",
-  doi = "10.5281/zenodo.15824828"
-)
+
+bibentry(bibtype = "Misc",
+         key = "mhango:2026",
+         title = "artesianwells: Artesian Well Site Assessment Data",
+         author = person(given = "Emmanuel",
+                         family = "Mhango",
+                         email = "emmanuellmhango@gmail.com",
+                         comment = c(ORCID = "0000-0003-3197-6244")),
+         year = "2026",
+         doi = "10.5281/zenodo.15824828",
+         url = "https://github.com/openwashdata/artesianwells",
+         abstract = "A dataset capturing geospatial, structural, usage, and management characteristics of artesian well sites.",
+         keywords = "artesian wells,water resources,Malawi,water management,geospatial data",
+         version = "0.1.1")
